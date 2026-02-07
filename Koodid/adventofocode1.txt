@@ -1,0 +1,33 @@
+#1abc2
+
+kogu_tekst = input()
+
+ridade_kaupa = kogu_tekst.split( )
+
+summa = 0
+for asi in ridade_kaupa
+    tähehaaval = [asi]
+    esimene_number = 0
+    viimane_number = 0
+
+    for y in tähehaaval
+        if y.isdigit() == True
+            esimene_number = y
+            break
+    
+    for z in tähehaaval[-1]
+        if z.isdigit() == True
+            viimane_number = z
+            break
+    
+    print(meie_arv, n)
+    summa += int(meie_arv)
+
+print(Summa on)
+print(summa)
+
+
+1 2 
+3 8 
+1 5 
+7 7 
